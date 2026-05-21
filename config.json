@@ -1,0 +1,5 @@
+{
+  "baseUrl": "http://39.105.189.200:9601",
+  "pageSize": 100,
+  "concurrency": 4
+}

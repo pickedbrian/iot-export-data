@@ -1,0 +1,16 @@
+{
+  "name": "iot-export-data",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interactive CLI for exporting IoT platform history data to CSV",
+  "main": "index.js",
+  "bin": {
+    "iot-export-data": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
